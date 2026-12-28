@@ -1,69 +1,35 @@
-<!-- Banner principal (puedes cambiar el enlace a una imagen tuya o generada con herramientas como readme.so o banner-creator.tools) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C258D,100:4389A2&height=180&section=header&text=Hi%20👋%20I'm%20Martín&fontSize=30&fontAlign=50&fontColor=ffffff" alt="banner"/>
-</p>
+# Martín José Caro Sanz
 
-<h3 align="center">🌐 Full Stack Developer </h3>
+**Simulation & Test Automation Software Engineer | Akkodis @ Airbus DS | Python, MATLAB/Simulink | AI Developer**
 
+Simulation and Test Automation Software Engineer at Akkodis working on the Airbus DS SiRTAP program, focused on test bench automation, simulation software, and data processing. I build internal tools that turn slow manual testing into reliable one-click workflows using Python, MATLAB/Simulink, Linux, Git, Bitbucket, and Jira.
 
-## 👨‍💻 About Me
-
-I'm a **Full Stack Developer** trained at [4Geeks Academy](https://4geeksacademy.com/) with a background in **aerospace engineering**. I love building complete web applications — making everything fit and run smoothly from front to back 🚀.
-
-💡 Self-taught learner with a structured training background. I'm currently working on my project Beacon, and exploring new technologies like AWS ☁️.
-🎯 I'm looking to keep growing through new projects, collaborations, and real-world challenges.
+Outside aerospace, I hold a Postgraduate Degree in AI for Aerospace Engineering (UPM) and build Full-Stack web applications and LLM-powered automation workflows.
 
 ---
 
-## 🤝 Looking for
-- Collaborations on open-source projects
-- Opportunities related to full stack and cloud development
-- International remote teams
+## Featured Projects
+
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Sentinel** *(Private)* | Self-hosted async Python and Telegram LLM tool-calling agent over an Obsidian Markdown vault, with Google Calendar OAuth 2.0 CRUD, confirmation guardrails, and persistent SQLite memory. | Python, Asyncio, Telegram API, LLMs, OAuth 2.0, SQLite | Private repo |
+| **Nexus Finance** *(Private)* | Multi-account personal wealth and cashflow platform connecting live Open Banking (PSD2) APIs with server caching, Dual Real/Demo privacy mode, and a custom financial rules engine. | Next.js 16, React 19, TypeScript, FastAPI, PostgreSQL, Supabase, Auth.js | [Live Demo](https://bank-web-five.vercel.app/) |
+| **Ibermad** | Production corporate website for Ibermad Medio Ambiente y Desarrollo S.L. with SPA-style routing, Apache `.htaccess` security headers, HTTPS canonicalization, GZIP caching, Schema.org SEO, and GDPR/LSSI compliance. | HTML5, Tailwind CSS, Modular JS, Apache, Technical SEO | [ibermad.es](https://ibermad.es) / [Repo](https://github.com/martincaross/ibermad_web) |
+| **Beacon** | Full-Stack civic issue reporting platform with RESTful backend services, relational data models, JWT/Firebase auth, and responsive React UI deployed on Render. | React, JavaScript, Python, Flask, PostgreSQL, SQLAlchemy | [Live App](https://appreportes-1.onrender.com) / [Repo](https://github.com/martincaross/Beacon) |
 
 ---
 
-## 📫 Reach Me
+## Tech Stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/martín-josé-caro-sanz-7171bb21a/)
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martincaross)
-
----
-
-## 🛠️ Tech Stack
-
-| Frontend | Backend | Database | Version Control |
-|----------|---------|----------|-----------------|
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) | | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) | |  |
-| ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) | ![API](https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=api&logoColor=white) | |  |
-| ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |  | |  |
+- **Languages & Scripting:** Python, MATLAB, Simulink, TypeScript, JavaScript, SQL, Bash, Batch (`.bat`), C/C++ (basic)
+- **Simulation, Test & Engineering Tools:** Test Automation, MIL / HIL Verification, SI2, AIDASS, Linux, Git, Bitbucket, Sourcetree, GitHub, Jira, Confluence, IBM DOORS
+- **AI & Data:** LLM Tool-Calling Agents, Machine Learning, Deep Learning, TensorFlow, Keras, Anaconda, Jupyter, Google Colab
+- **Web & Databases:** Next.js 16, React 19, FastAPI, Flask, PostgreSQL, Supabase, SQLite, SQLAlchemy, Tailwind CSS, REST APIs, Auth.js, OAuth 2.0
 
 ---
 
-🚧 In Progress
-- Working on: Beacon – Final bootcamp project (coming soon to my GitHub)
-- Learning: AWS Cloud Practitioner + basic German 🇩🇪
-- Tools: React Native + MongoDB
+## Languages & Connect
 
----
-
-## 🌍 Idiomas
-
-- 🇪🇸 Español (nativo)  
-- 🇬🇧 Inglés (intermedio)  
-- 🇩🇪 Alemán (básico)
-
----
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=martincaross&show_icons=true&theme=github_dark&hide_border=true&hide_title=false" alt="Martín's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=martincaross&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
+- **Languages:** Spanish (Native) | English (Full Professional Proficiency)
+- **LinkedIn:** [linkedin.com/in/martín-josé-caro-sanz](https://www.linkedin.com/in/mart%C3%ADn-jos%C3%A9-caro-sanz)
+- **Email:** martinjcaro@gmail.com
