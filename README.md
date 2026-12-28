@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=175&section=header&text=Martin%20Jose%20Caro%20Sanz&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Simulation%20and%20Test%20Automation%20Software%20Engineer%20%7C%20AI%20Developer&descAlignY=63&descSize=15" alt="Martín José Caro Sanz Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=175&section=header&text=Mart%C3%ADn%20Jos%C3%A9%20Caro%20Sanz&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Simulation%20%26amp%3B%20Test%20Automation%20Software%20Engineer%20%40%20Akkodis%20(Airbus%20DS)%20%7C%20Python%2C%20MATLAB%2FSimulink%20%7C%20Full-Stack%20%26amp%3B%20AI%20Developer&descAlignY=64&descSize=11" alt="Martín José Caro Sanz Banner" />
 </p>
 
 <p align="center">
