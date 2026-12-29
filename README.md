@@ -27,7 +27,7 @@ Outside aerospace, I hold a **Postgraduate Degree in AI for Aerospace Engineerin
 | **Sentinel** *(Private)* | Self-hosted async Python and Telegram LLM tool-calling agent over an Obsidian Markdown vault, with Google Calendar OAuth 2.0 CRUD, confirmation guardrails, and persistent SQLite memory. | Python, Asyncio, Telegram API, LLMs, OAuth 2.0, SQLite | Private repo |
 | **Nexus Finance** *(Private)* | Multi-account personal wealth and cashflow platform connecting live Open Banking (PSD2) APIs with server caching, Dual Real/Demo privacy mode, and a custom financial rules engine. | Next.js 16, React 19, TypeScript, FastAPI, PostgreSQL, Supabase, Auth.js | [Live Demo](https://bank-web-five.vercel.app/) |
 | **Ibermad** | Production corporate website for Ibermad Medio Ambiente y Desarrollo S.L. with SPA-style routing, Apache `.htaccess` security headers, HTTPS canonicalization, GZIP caching, Schema.org SEO, and GDPR/LSSI compliance. | HTML5, Tailwind CSS, Modular JS, Apache, Technical SEO | [ibermad.es](https://ibermad.es) / [Repo](https://github.com/martincaross/ibermad_web) |
-| **Beacon** | Full-Stack civic issue reporting platform with RESTful backend services, relational data models, JWT/Firebase auth, and responsive React UI deployed on Render. | React, JavaScript, Python, Flask, PostgreSQL, SQLAlchemy | [Live App](https://appreportes-1.onrender.com) / [Repo](https://github.com/martincaross/Beacon) |
+| **Beacon** | Full-Stack civic issue reporting platform with RESTful backend services, relational data models, JWT/Firebase auth, and responsive React UI deployed on Vercel. | React, JavaScript, Python, Flask, PostgreSQL, SQLAlchemy | [Live App](https://beacon-nu-olive.vercel.app) / [Repo](https://github.com/martincaross/Beacon) |
 
 ---
 
