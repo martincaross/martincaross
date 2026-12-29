@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mart%C3%ADn-jos%C3%A9-caro-sanz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/martin-caro-sanz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://bank-web-five.vercel.app/"><img src="https://img.shields.io/badge/Nexus_Finance_Demo-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Nexus Finance Demo" /></a>
   <a href="https://ibermad.es"><img src="https://img.shields.io/badge/Ibermad_Live-166534?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ibermad Live" /></a>
   <a href="mailto:martinjcaro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
