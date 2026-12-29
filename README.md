@@ -76,7 +76,6 @@ Outside aerospace, I hold a **Postgraduate Degree in AI for Aerospace Engineerin
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=martincaross&theme=tokyonight" alt="Profile Details" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=martincaross&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=martincaross&theme=tokyonight" alt="Repos per Language" />
 </p>
 <p align="center">
